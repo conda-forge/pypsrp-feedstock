@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pypsrp
-  version: "0.9.1"
+  version: "0.10.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pypsrp-${{ version }}.tar.gz
-  sha256: 3ad41285739d5f8107dd8277ae00e86ee44153aae5e82fb578ac8048307e0d12
+  sha256: 7d86b37d3016f65f043a9de14d53433111ad11fcb422f743a10821725edeac36
 
 build:
   number: 0
