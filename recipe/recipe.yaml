@@ -21,19 +21,22 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools >=77.0.0
+    - setuptools >=77.0.3
   run:
     - python >=${{ python_min }}
     - cryptography >=3.1
     - pyspnego >=0.7.0,<1.0.0
     - requests >=2.27.0
+    - urllib3 >=1.21.1
 
 tests:
   - python:
       imports:
         - pypsrp
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: PowerShell Remoting Protocol and WinRM for Python
